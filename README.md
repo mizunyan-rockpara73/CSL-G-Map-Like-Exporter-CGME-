@@ -3,7 +3,9 @@
 A **Cities: Skylines** mod that exports your city's roads, railways, transit lines, terrain, and landmarks into a standalone, interactive Google Maps-style HTML file.
 
 * **Latest Version:** v1.1.0.0
+* **Steam Workshop:** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3848643585)
 * **Blog / Guide:** [asobu.blog (English Guide)](https://asobu.blog/blog/csl-g-map-like-exporter-en/)
+* **Sample MAP:** [SAMPLE MAP](https://asobu.blog/cgme_sample_map.html)
 * **Author:** Mizunyan (Steam Workshop Name：rockpara73)
 
 ---
@@ -48,7 +50,9 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 **Cities: Skylines** の都市データ（道路・線路・路線図・地形・施設名など）を、ブラウザで拡大・縮小・検索できる **Googleマップ風のインタラクティブHTMLファイル** として出力するMODです。
 
 * **最新バージョン:** v1.1.0.0
+* **Steamワークショップ:** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3848643585)
 * **解説ブログ:** [あそぶログ！](https://asobu.blog/blog/csl-g-map-like-exporter/)
+* **サンプル地図:** [SAMPLE MAP](https://asobu.blog/cgme_sample_map.html)
 * **制作:** みずにゃん (Steamワークショップ名：rockpara73)
 
 ## 主な機能
